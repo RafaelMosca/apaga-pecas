@@ -1,0 +1,12 @@
+{
+  "name": "Apaga Peças",
+  "short_name": "Apaga Peças",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#101a3d",
+  "theme_color": "#101a3d",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
